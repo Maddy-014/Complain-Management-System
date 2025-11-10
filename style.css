@@ -1,0 +1,153 @@
+/* Top Navigation Bar */
+nav {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 24px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(12px);
+  padding: 10px 26px;
+  border-radius: 14px;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #2b2b2b;
+  transition: 0.25s;
+}
+
+nav a:hover {
+  color: #1c4fd7;
+}
+
+/* Soft White / Off-White Gradient Background */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffffff, #f5f7fa, #ffffff);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Glassmorphism Card */
+form, .box {
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 18px;
+  padding: 28px;
+  width: 360px;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* 👇 Force vertical stacking & centering inside forms */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;              /* even spacing between elements */
+}
+
+h2 {
+  color: #2b2b2b;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+}
+
+/* Inputs */
+input, textarea {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #d0d0d0;
+  background: rgba(255,255,255,0.95);
+  color: #2b2b2b;
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: 0.25s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #2b6ef5;           /* ✅ blue border on focus */
+  box-shadow: 0 0 8px rgba(43,110,245,0.35); /* ✅ soft glow */
+  background: white;
+}
+
+.input-group {
+  position: relative;
+  width: 100%;
+  max-width: 260px;
+  margin: 10px auto;
+}
+
+.input-group i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6f6f6f;
+  font-size: 16px;
+}
+
+.input-group input {
+  padding-left: 36px;  /* space for icon */
+}
+
+textarea {
+  height: 110px;
+  resize: none;
+}
+
+/* Primary Buttons */
+
+.btn-small, button.btn-small {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #2b6ef5;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  transition: 0.25s ease;
+}
+
+
+.btn-small:hover, button.btn-small:hover {
+  background: #1c4fd7;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+
+
+/* Side-by-side buttons where needed (Home/Back rows) */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* Simple links (if any left) */
+a.link {
+  margin-top: 8px;
+  color: #2b6ef5;
+  text-decoration: none;
+  font-size: 14px;
+}
+a.link:hover { text-decoration: underline; }

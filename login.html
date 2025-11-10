@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<form method="POST">
+  <h2>Login</h2>
+
+  <div class="input-group">
+    <i class="fa-solid fa-envelope"></i>
+    <input type="email" name="email" placeholder="Email" required>
+  </div>
+
+  <div class="input-group">
+    <i class="fa-solid fa-lock"></i>
+    <input type="password" name="password" placeholder="Password" required>
+  </div>
+
+  <div class="button-row">
+    <button type="submit" class="btn-small">Login</button>
+    <a href="/register" class="btn-small">Sign Up</a>
+  </div>
+
+</form>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script>
+  const params = new URLSearchParams(window.location.search);
+
+  if (params.get("error") === "user") {
+    Swal.fire({
+      icon: 'error',
+      title: 'Account Not Found',
+      text: 'No account exists with that email.',
+      confirmButtonColor: '#2b6ef5'
+    }).then(() => {
+      history.replaceState(null, '', '/login');
+    });
+  }
+
+  if (params.get("error") === "password") {
+    Swal.fire({
+      icon: 'error',
+      title: 'Incorrect Password',
+      text: 'Invalid Login, Try again.',
+      confirmButtonColor: '#2b6ef5'
+    }).then(() => {
+      history.replaceState(null, '', '/login');
+    });
+  }
+</script>
+</body>
+</html>

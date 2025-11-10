@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<form method="POST">
+  <h2>Sign Up</h2>
+
+  <div class="input-group">
+    <i class="fa-solid fa-user"></i>
+    <input type="text" name="name" placeholder="Full Name" required>
+  </div>
+
+  <div class="input-group">
+    <i class="fa-solid fa-envelope"></i>
+    <input type="email" name="email" placeholder="Email" required>
+  </div>
+
+  <div class="input-group">
+    <i class="fa-solid fa-lock"></i>
+    <input type="password" name="password" placeholder="Password" required>
+  </div>
+
+  <div class="button-row">
+    <button type="submit" class="btn-small">Sign Up</button>
+    <a href="/login" class="btn-small">Login</a>
+  </div>
+
+</form>
+
+<!-- SweetAlert (will be used soon in Step C) -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>

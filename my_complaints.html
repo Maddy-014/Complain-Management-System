@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Complaints</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+  <a href="/home">Home</a>
+    <a href="javascript:history.back()">Back</a>
+  <a href="/complaint">File Complaint</a>
+  <a href="/logout">Logout</a>
+</nav>
+
+<div class="box">
+  <h2>My Complaints</h2>
+
+  {% if complaints %}
+      <ul>
+      {% for c in complaints %}
+          <li><strong>{{ c[1] }}:</strong> {{ c[0] }}</li>
+      {% endfor %}
+      </ul>
+  {% else %}
+      <p>No complaints submitted yet.</p>
+  {% endif %}
+</div>
+
+</body>
+</html>
